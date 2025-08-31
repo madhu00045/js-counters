@@ -12,7 +12,7 @@ var interval = setInterval(function () {
 
     countDown.style.fontSize = initialCountdown * 100 + "px";
 
-    var imagePath = initialCountdown % 2 === 0 ? '/images/bg1.jpg' : './images/bg2.jpg';
+    var imagePath = initialCountdown % 2 === 0 ? './images/bg1.jpg' : './images/bg2.jpg';
     bgImage.src = imagePath;
     bgImage.style.width = initialCountdown * 100 + "px";
 
